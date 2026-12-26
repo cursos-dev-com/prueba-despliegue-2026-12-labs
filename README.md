@@ -2,4 +2,8 @@
 
 Enunciado de prueba de la tarea lab-01.
 
-El enunciado es el siguiente: si tienes pollo, arroz y culantro, ¿qué comida peruana podrías cocinar?
+## Respuesta
+
+Arroz con pollo.
+
+Es un plato peruano en el que el arroz se cocina con el pollo y con un aderezo de culantro licuado, que le da su color verde y su sabor característico.
